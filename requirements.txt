@@ -1,0 +1,7 @@
+openai
+twilio
+hubspot-api-client
+google-api-python-client
+google-auth-oauthlib
+flask
+python-dotenv
